@@ -1,0 +1,92 @@
+<UserControl x:Class="WpfApp1.Views.WorkoutDetailView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Edit Workout" FontSize="24" FontWeight="Bold"
+                   Foreground="{StaticResource TextBrush}" Margin="0,0,0,16"/>
+
+        <Border Grid.Row="1" Background="White" CornerRadius="8"
+                BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                Padding="16" Margin="0,0,0,16">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="200"/>
+                    <ColumnDefinition Width="150"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0" Margin="0,0,16,0">
+                    <Label Content="Workout Name"/>
+                    <TextBox Text="{Binding Workout.Name, UpdateSourceTrigger=PropertyChanged}"/>
+                </StackPanel>
+                <StackPanel Grid.Column="1" Margin="0,0,16,0">
+                    <Label Content="Date"/>
+                    <DatePicker SelectedDate="{Binding Workout.Date}"/>
+                </StackPanel>
+                <StackPanel Grid.Column="2">
+                    <Label Content="Notes"/>
+                    <TextBox Text="{Binding Workout.Notes}"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <DataGrid Grid.Row="2" ItemsSource="{Binding WorkoutExercises}"
+                  SelectedItem="{Binding SelectedWorkoutExercise}"
+                  Margin="0,0,0,16">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="#" Binding="{Binding OrderIndex}" Width="40"/>
+                <DataGridTextColumn Header="Exercise" Binding="{Binding Exercise.Name}" Width="*"/>
+                <DataGridTextColumn Header="Type" Binding="{Binding Exercise.Type}" Width="100"/>
+                <DataGridTextColumn Header="Sets" Binding="{Binding Sets}" Width="60"/>
+                <DataGridTextColumn Header="Reps" Binding="{Binding Reps}" Width="60"/>
+                <DataGridTextColumn Header="Weight (kg)" Binding="{Binding Weight}" Width="100"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <Border Grid.Row="3" Background="White" CornerRadius="8"
+                BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                Padding="16" Margin="0,0,0,16">
+            <StackPanel>
+                <TextBlock Text="Add Exercise" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                <WrapPanel>
+                    <StackPanel Margin="0,0,12,0">
+                        <Label Content="Exercise"/>
+                        <ComboBox ItemsSource="{Binding AvailableExercises}"
+                                  SelectedItem="{Binding SelectedExerciseToAdd}"
+                                  DisplayMemberPath="Name" Width="200"/>
+                    </StackPanel>
+                    <StackPanel Margin="0,0,12,0">
+                        <Label Content="Sets"/>
+                        <TextBox Text="{Binding AddSets}" Width="60"/>
+                    </StackPanel>
+                    <StackPanel Margin="0,0,12,0">
+                        <Label Content="Reps"/>
+                        <TextBox Text="{Binding AddReps}" Width="60"/>
+                    </StackPanel>
+                    <StackPanel Margin="0,0,12,0">
+                        <Label Content="Weight (kg)"/>
+                        <TextBox Text="{Binding AddWeight}" Width="80"/>
+                    </StackPanel>
+                    <Button Content="+ Add" Command="{Binding AddExerciseCommand}"
+                            Style="{StaticResource AccentButton}" VerticalAlignment="Bottom"/>
+                    <Button Content="Remove Selected" Command="{Binding RemoveExerciseCommand}"
+                            Style="{StaticResource DangerButton}" VerticalAlignment="Bottom" Margin="8,0,0,0"/>
+                </WrapPanel>
+            </StackPanel>
+        </Border>
+
+        <WrapPanel Grid.Row="4">
+            <Button Content="💾 Save" Command="{Binding SaveWorkoutCommand}"
+                    Style="{StaticResource PrimaryButton}" Margin="0,0,8,0"/>
+            <Button Content="Cancel" Command="{Binding CancelCommand}"
+                    Style="{StaticResource GhostButton}"/>
+        </WrapPanel>
+    </Grid>
+</UserControl>

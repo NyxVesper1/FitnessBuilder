@@ -1,0 +1,47 @@
+<UserControl x:Class="WpfApp1.Views.ExecuteWorkoutView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" Margin="0,0,0,16">
+            <TextBlock Text="{Binding Workout.Name, StringFormat='Execute: {0}'}"
+                       FontSize="24" FontWeight="Bold" Foreground="{StaticResource TextBrush}"/>
+            <Border HorizontalAlignment="Right" Background="{StaticResource AccentBrush}"
+                    CornerRadius="20" Padding="16,6">
+                <TextBlock Text="{Binding ElapsedTime}" Foreground="White"
+                           FontSize="18" FontWeight="Bold" FontFamily="Consolas"/>
+            </Border>
+        </Grid>
+
+        <TextBlock Grid.Row="1" Text="Record your actual results:"
+                   Foreground="{StaticResource MutedBrush}" Margin="0,0,0,12"/>
+
+        <DataGrid Grid.Row="2" ItemsSource="{Binding Entries}" AutoGenerateColumns="False"
+                  CanUserAddRows="False" GridLinesVisibility="Horizontal"
+                  HorizontalGridLinesBrush="{StaticResource BorderBrush}">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Exercise" Binding="{Binding ExerciseName}" Width="*" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Plan Sets" Binding="{Binding PlannedSets}" Width="80" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Plan Reps" Binding="{Binding PlannedReps}" Width="80" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Plan Wt." Binding="{Binding PlannedWeight}" Width="80" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Actual Sets" Binding="{Binding ActualSets, UpdateSourceTrigger=PropertyChanged}" Width="90"/>
+                <DataGridTextColumn Header="Actual Reps" Binding="{Binding ActualReps, UpdateSourceTrigger=PropertyChanged}" Width="90"/>
+                <DataGridTextColumn Header="Actual Wt." Binding="{Binding ActualWeight, UpdateSourceTrigger=PropertyChanged}" Width="90"/>
+                <DataGridTextColumn Header="Notes" Binding="{Binding Notes, UpdateSourceTrigger=PropertyChanged}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <WrapPanel Grid.Row="3" Margin="0,16,0,0">
+            <Button Content="✓ Finish Workout" Command="{Binding FinishCommand}"
+                    Style="{StaticResource AccentButton}" Margin="0,0,8,0"/>
+            <Button Content="Cancel" Command="{Binding CancelCommand}"
+                    Style="{StaticResource GhostButton}"/>
+        </WrapPanel>
+    </Grid>
+</UserControl>

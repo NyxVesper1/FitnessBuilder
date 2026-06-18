@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" agent="Cursor">
+  <diagram id="uc-fitness-builder" name="UseCase-Diagram">
+    <mxGraphModel dx="1212" dy="733" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a9FdmdpcBLG8blUyL--H-1" edge="1" parent="1" source="actor" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="uc_launch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=12;" value="Користувач" vertex="1">
+          <mxGeometry height="70" width="40" x="50" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_launch" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Запустити додаток" vertex="1">
+          <mxGeometry height="50" width="170" x="160" y="367" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_main" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontStyle=1;" value="Головне вікно" vertex="1">
+          <mxGeometry height="60" width="180" x="470" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_exlist" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Переглянути каталог вправ" vertex="1">
+          <mxGeometry height="50" width="190" x="160" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_exadd" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Додати вправу" vertex="1">
+          <mxGeometry height="50" width="160" x="380" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_exedit" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Редагувати вправу" vertex="1">
+          <mxGeometry height="50" width="160" x="380" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_exdel" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Видалити вправу" vertex="1">
+          <mxGeometry height="50" width="160" x="160" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_exfilter" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Фільтрувати вправи" vertex="1">
+          <mxGeometry height="50" width="160" x="10" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_wolist" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Переглянути список тренувань" vertex="1">
+          <mxGeometry height="50" width="200" x="690" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_wocreate" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Створити тренування" vertex="1">
+          <mxGeometry height="50" width="180" x="680" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_wodetail" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Відкрити деталі тренування" vertex="1">
+          <mxGeometry height="50" width="200" x="910" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_woaddex" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Додати вправу до тренування" vertex="1">
+          <mxGeometry height="50" width="200" x="980" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_wofilter" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Фільтрувати тренування" vertex="1">
+          <mxGeometry height="50" width="190" x="910" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_execute" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Виконати тренування" vertex="1">
+          <mxGeometry height="50" width="180" x="340" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_savelog" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Зберегти результати (ProgressLog)" vertex="1">
+          <mxGeometry height="50" width="210" x="150" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_progress" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Переглянути графік прогресу" vertex="1">
+          <mxGeometry height="50" width="200" x="560" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_calendar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Переглянути календар тренувань" vertex="1">
+          <mxGeometry height="50" width="210" x="780" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_stats" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Переглянути статистику місяця" vertex="1">
+          <mxGeometry height="50" width="200" x="560" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="l_launch_main" edge="1" parent="1" source="uc_launch" style="endArrow=none;endFill=0;strokeWidth=1.5;endSize=16;html=1;startArrow=block;startFill=0;startSize=16;" target="uc_main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_main_exlist" edge="1" parent="1" source="uc_main" style="endArrow=none;endFill=0;strokeWidth=1.5;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_exlist">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_exlist_exadd" edge="1" parent="1" source="uc_exlist" style="endArrow=none;endFill=0;strokeWidth=1;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_exadd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_exlist_exedit" edge="1" parent="1" source="uc_exlist" style="endArrow=none;endFill=0;strokeWidth=1;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_exedit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_exlist_exdel" edge="1" parent="1" source="uc_exlist" style="endArrow=none;endFill=0;strokeWidth=1;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_exdel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_exlist_exfilter" edge="1" parent="1" source="uc_exlist" style="endArrow=none;endFill=0;strokeWidth=1;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_exfilter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_main_wolist" edge="1" parent="1" source="uc_main" style="endArrow=none;endFill=0;strokeWidth=1.5;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_wolist">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_main_wocreate" edge="1" parent="1" source="uc_wolist" style="endArrow=none;endFill=0;strokeWidth=1;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_wocreate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_wolist_detail" edge="1" parent="1" source="uc_wolist" style="endArrow=none;endFill=0;strokeWidth=1;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_wodetail">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_detail_addex" edge="1" parent="1" source="uc_wodetail" style="endArrow=none;endFill=0;strokeWidth=1;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_woaddex">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_wolist_filter" edge="1" parent="1" source="uc_wolist" style="endArrow=none;endFill=0;strokeWidth=1;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_wofilter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_main_exec" edge="1" parent="1" source="uc_main" style="endArrow=none;endFill=0;strokeWidth=1.5;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_execute">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_exec_save" edge="1" parent="1" source="uc_execute" style="endArrow=none;endFill=0;dashed=1;strokeWidth=1;fontSize=10;endSize=12;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_savelog" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_main_progress" edge="1" parent="1" source="uc_main" style="endArrow=none;endFill=0;strokeWidth=1.5;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_progress">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_main_calendar" edge="1" parent="1" source="uc_main" style="endArrow=none;endFill=0;strokeWidth=1.5;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_calendar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_main_stats" edge="1" parent="1" source="uc_progress" style="endArrow=none;endFill=0;strokeWidth=1;endSize=12;dashed=1;html=1;startArrow=open;startFill=0;startSize=12;" target="uc_stats">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

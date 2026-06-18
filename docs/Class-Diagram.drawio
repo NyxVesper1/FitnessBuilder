@@ -1,0 +1,284 @@
+<mxfile host="app.diagrams.net" agent="Cursor">
+  <diagram id="class-fitness-builder" name="Class-Diagram">
+    <mxGraphModel dx="3239" dy="2127" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BaseViewModel" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="BaseViewModel" vertex="1">
+          <mxGeometry height="90" width="240" x="380" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="BVM_a" parent="BaseViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="# _isLoading : bool" vertex="1">
+          <mxGeometry height="26" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="BVM_sep" parent="BaseViewModel" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="240" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="BVM_m" parent="BaseViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ OnPropertyChanged(string)" vertex="1">
+          <mxGeometry height="26" width="240" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="MainViewModel" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="MainViewModel" vertex="1">
+          <mxGeometry height="116" width="240" x="650" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="MVM_a" parent="MainViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ CurrentView : object&#xa;+ NavigateCommand : ICommand" vertex="1">
+          <mxGeometry height="52" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="MVM_sep" parent="MainViewModel" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="240" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="MVM_m" parent="MainViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ NavigateTo(viewModel)" vertex="1">
+          <mxGeometry height="26" width="240" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="ExercisesViewModel" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="ExercisesViewModel" vertex="1">
+          <mxGeometry height="130" width="240" x="-50" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="EVM_a" parent="ExercisesViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ Exercises : ObservableCollection&#xa;+ FilterType : string&#xa;+ FilterMuscle : string" vertex="1">
+          <mxGeometry height="64" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="EVM_sep" parent="ExercisesViewModel" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="240" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="EVM_m" parent="ExercisesViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ LoadAsync() : Task" vertex="1">
+          <mxGeometry height="26" width="240" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="WorkoutsViewModel" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="WorkoutsViewModel" vertex="1">
+          <mxGeometry height="130" width="240" x="320" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="WVM_a" parent="WorkoutsViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ Workouts : ObservableCollection&#xa;+ SearchText : string&#xa;+ SelectedWorkout : Workout" vertex="1">
+          <mxGeometry height="64" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="WVM_sep" parent="WorkoutsViewModel" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="240" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WVM_m" parent="WorkoutsViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ LoadAsync() : Task" vertex="1">
+          <mxGeometry height="26" width="240" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="WorkoutDetailViewModel" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="WorkoutDetailViewModel" vertex="1">
+          <mxGeometry height="130" width="240" x="660" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="WDVM_a" parent="WorkoutDetailViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ Workout : Workout&#xa;+ Exercises : ObservableCollection&#xa;+ IsCompleted : bool" vertex="1">
+          <mxGeometry height="64" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="WDVM_sep" parent="WorkoutDetailViewModel" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="240" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WDVM_m" parent="WorkoutDetailViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ SaveCommand / AddExerciseCommand" vertex="1">
+          <mxGeometry height="26" width="240" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ExerciseService" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="ExerciseService" vertex="1">
+          <mxGeometry height="168" width="270" x="960" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="ES_a" parent="ExerciseService" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="- _factory : IDbContextFactory&lt;AppDbContext&gt;" vertex="1">
+          <mxGeometry height="26" width="270" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ES_sep" parent="ExerciseService" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="270" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ES_m" parent="ExerciseService" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ GetAllAsync() : Task&lt;List&lt;Exercise&gt;&gt;&#xa;+ GetFilteredAsync(type, muscle) : Task&#xa;+ AddAsync(exercise) : Task&#xa;+ UpdateAsync(exercise) : Task&#xa;+ DeleteAsync(id) : Task" vertex="1">
+          <mxGeometry height="104" width="270" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="ProgressViewModel" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="ProgressViewModel" vertex="1">
+          <mxGeometry height="130" width="240" x="30" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="PVM_a" parent="ProgressViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ ChartSeries : ISeries[]&#xa;+ SelectedExercise : Exercise&#xa;+ Logs : ObservableCollection" vertex="1">
+          <mxGeometry height="64" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="PVM_sep" parent="ProgressViewModel" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="240" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="PVM_m" parent="ProgressViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ LoadChartAsync() : Task" vertex="1">
+          <mxGeometry height="26" width="240" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="CalendarViewModel" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="CalendarViewModel" vertex="1">
+          <mxGeometry height="130" width="240" x="310" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="CVM_a" parent="CalendarViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ CurrentMonth : DateTime&#xa;+ CalendarDays : ObservableCollection&#xa;+ WorkoutDates : HashSet&lt;DateTime&gt;" vertex="1">
+          <mxGeometry height="64" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="CVM_sep" parent="CalendarViewModel" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="240" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="CVM_m" parent="CalendarViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ BuildCalendarAsync() : Task" vertex="1">
+          <mxGeometry height="26" width="240" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="StatisticsViewModel" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="StatisticsViewModel" vertex="1">
+          <mxGeometry height="130" width="240" x="610" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="SVM_a" parent="StatisticsViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ TotalWorkouts : int&#xa;+ TotalTime : int&#xa;+ MonthSeries : ISeries[]" vertex="1">
+          <mxGeometry height="64" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SVM_sep" parent="StatisticsViewModel" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="240" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="SVM_m" parent="StatisticsViewModel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ LoadAsync() : Task" vertex="1">
+          <mxGeometry height="26" width="240" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="WorkoutService" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="WorkoutService" vertex="1">
+          <mxGeometry height="168" width="270" x="960" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="WS_a" parent="WorkoutService" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="- _factory : IDbContextFactory&lt;AppDbContext&gt;" vertex="1">
+          <mxGeometry height="26" width="270" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="WS_sep" parent="WorkoutService" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="270" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="WS_m" parent="WorkoutService" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ GetAllAsync() : Task&lt;List&lt;Workout&gt;&gt;&#xa;+ AddAsync(workout) : Task&#xa;+ UpdateAsync(workout) : Task&#xa;+ DeleteAsync(id) : Task&#xa;+ GetStatsAsync(month) : Task" vertex="1">
+          <mxGeometry height="104" width="270" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="AppDbContext" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="AppDbContext" vertex="1">
+          <mxGeometry height="168" width="260" x="960" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="DB_a" parent="AppDbContext" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ Exercises : DbSet&lt;Exercise&gt;&#xa;+ Workouts : DbSet&lt;Workout&gt;&#xa;+ WorkoutExercises : DbSet&lt;WorkoutExercise&gt;&#xa;+ ProgressLogs : DbSet&lt;ProgressLog&gt;" vertex="1">
+          <mxGeometry height="104" width="260" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="DB_sep" parent="AppDbContext" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="DB_m" parent="AppDbContext" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="# OnModelCreating(ModelBuilder)" vertex="1">
+          <mxGeometry height="26" width="260" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Exercise" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="Exercise" vertex="1">
+          <mxGeometry height="194" width="220" x="30" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="Ex_a" parent="Exercise" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ Id : int&#xa;+ Name : string&#xa;+ Type : string&#xa;+ MuscleGroup : string&#xa;+ Difficulty : int&#xa;+ Description : string&#xa;+ VideoUrl : string" vertex="1">
+          <mxGeometry height="168" width="220" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Workout" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="Workout" vertex="1">
+          <mxGeometry height="168" width="220" x="290" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="Wo_a" parent="Workout" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ Id : int&#xa;+ Name : string&#xa;+ Date : DateTime&#xa;+ Duration : int&#xa;+ Notes : string&#xa;+ IsCompleted : bool" vertex="1">
+          <mxGeometry height="130" width="220" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="WorkoutExercise" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="WorkoutExercise" vertex="1">
+          <mxGeometry height="194" width="230" x="550" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="WE_a" parent="WorkoutExercise" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ Id : int&#xa;+ WorkoutId : int (FK)&#xa;+ ExerciseId : int (FK)&#xa;+ Sets : int&#xa;+ Reps : int&#xa;+ Weight : double&#xa;+ OrderIndex : int" vertex="1">
+          <mxGeometry height="168" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ProgressLog" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="ProgressLog" vertex="1">
+          <mxGeometry height="194" width="230" x="820" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="PL_a" parent="ProgressLog" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" value="+ Id : int&#xa;+ WorkoutExerciseId : int (FK)&#xa;+ ActualSets : int&#xa;+ ActualReps : int&#xa;+ ActualWeight : double&#xa;+ Notes : string&#xa;+ LoggedAt : DateTime" vertex="1">
+          <mxGeometry height="168" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="inh_main" edge="1" parent="1" source="MainViewModel" style="endArrow=block;endFill=0;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="BaseViewModel">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="-30" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inh_evm" edge="1" parent="1" source="ExercisesViewModel" style="endArrow=block;endFill=0;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="BaseViewModel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inh_wvm" edge="1" parent="1" source="WorkoutsViewModel" style="endArrow=block;endFill=0;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="BaseViewModel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inh_wdvm" edge="1" parent="1" source="WorkoutDetailViewModel" style="endArrow=block;endFill=0;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="BaseViewModel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inh_pvm" edge="1" parent="1" source="ProgressViewModel" style="endArrow=block;endFill=0;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="BaseViewModel">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inh_cvm" edge="1" parent="1" source="CalendarViewModel" style="endArrow=block;endFill=0;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="BaseViewModel">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inh_svm" edge="1" parent="1" source="StatisticsViewModel" style="endArrow=block;endFill=0;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="BaseViewModel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u_evm_es" edge="1" parent="1" source="ExercisesViewModel" style="endArrow=open;endFill=0;strokeWidth=1;fontSize=10;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ExerciseService" value="uses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="-30" />
+              <mxPoint x="870" y="-80" />
+              <mxPoint x="970" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_wvm_ws" edge="1" parent="1" source="WorkoutsViewModel" style="endArrow=open;endFill=0;strokeWidth=1;fontSize=10;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="WS_m" value="uses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="650" />
+              <mxPoint x="810" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_wdvm_ws" edge="1" parent="1" source="WorkoutDetailViewModel" style="endArrow=open;endFill=0;strokeWidth=1;fontSize=10;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.2;entryDx=0;entryDy=0;" target="WorkoutService" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u_pvm_ws" edge="1" parent="1" source="ProgressViewModel" style="endArrow=open;endFill=0;strokeWidth=1;fontSize=10;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="WS_m" value="uses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_cvm_ws" edge="1" parent="1" source="CalendarViewModel" style="endArrow=open;endFill=0;strokeWidth=1;fontSize=10;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="WS_m" value="uses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_svm_ws" edge="1" parent="1" source="StatisticsViewModel" style="endArrow=open;endFill=0;strokeWidth=1;fontSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="WS_m" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u_es_db" edge="1" parent="1" source="ES_m" style="endArrow=open;endFill=0;strokeWidth=1;fontSize=10;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="DB_a" value="uses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1390" y="410" />
+              <mxPoint x="1390" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_ws_db" edge="1" parent="1" source="WorkoutService" style="endArrow=open;endFill=0;strokeWidth=1;fontSize=10;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" target="AppDbContext" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="db_ex" edge="1" parent="1" source="AppDbContext" style="endArrow=open;endFill=0;strokeWidth=1;" target="Exercise">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="834" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="db_wo" edge="1" parent="1" source="DB_a" style="endArrow=open;endFill=0;strokeWidth=1;exitX=0;exitY=1;exitDx=0;exitDy=0;" target="Workout">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="db_we" edge="1" parent="1" source="DB_m" style="endArrow=open;endFill=0;strokeWidth=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=1;exitDx=0;exitDy=0;" target="WorkoutExercise">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665" y="920" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="db_pl" edge="1" parent="1" source="AppDbContext" style="endArrow=open;endFill=0;strokeWidth=1;" target="ProgressLog">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="we_ex" edge="1" parent="1" source="WE_a" style="endArrow=open;endFill=0;strokeWidth=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="Ex_a">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="1270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="we_wo" edge="1" parent="1" source="WorkoutExercise" style="endArrow=open;endFill=0;strokeWidth=1;exitX=0;exitY=0.6;" target="Workout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pl_we" edge="1" parent="1" source="ProgressLog" style="endArrow=open;endFill=0;strokeWidth=1;exitX=0;exitY=0.5;" target="WorkoutExercise">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
